@@ -1,0 +1,1 @@
+{"version":3,"file":"rateLimit.routes.js","sourceRoot":"","sources":["../../src/routes/rateLimit.routes.ts"],"names":[],"mappings":";;;;;AAAA,qCAAiC;AACjC,+FAAsE;AAEtE,MAAM,MAAM,GAAG,IAAA,gBAAM,GAAE,CAAC;AAExB,MAAM,CAAC,IAAI,CAAC,QAAQ,EAAE,CAAC,GAAG,EAAE,GAAG,EAAE,EAAE;IACjC,8BAAmB,CAAC,KAAK,CAAC,GAAG,EAAE,GAAG,CAAC,CAAC;AACtC,CAAC,CAAC,CAAC;AAEH,kBAAe,MAAM,CAAC"}
